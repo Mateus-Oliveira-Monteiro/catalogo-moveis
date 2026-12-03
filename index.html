@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Desapego da casa · Catálogo de móveis</title>
+  <meta name="description" content="Móveis e eletrodomésticos à venda. Selecione os itens e veja o total." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Mudança · Tudo deve sair</p>
+      <h1>Desapego da casa</h1>
+      <p class="lead">Toque nos itens que te interessam para somar o valor total. Os itens marcados como <strong>presente</strong> são de graça, com a entrega a combinar.</p>
+    </div>
+  </header>
+
+  <nav class="filters wrap" id="filters" aria-label="Filtrar por cômodo"></nav>
+
+  <main class="wrap">
+    <section class="grid" id="grid" aria-live="polite"></section>
+  </main>
+
+  <footer class="bar" id="bar">
+    <div class="wrap bar-inner">
+      <div class="bar-info">
+        <span class="bar-count" id="count">Nenhum item selecionado</span>
+        <span class="bar-total" id="total">R$ 0</span>
+        <span class="bar-note" id="note"></span>
+      </div>
+      <div class="bar-actions">
+        <button class="btn ghost" id="clear" type="button">Limpar</button>
+        <button class="btn" id="copy" type="button">Copiar lista</button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lb-close" id="lbClose" type="button" aria-label="Fechar">×</button>
+    <button class="lb-nav prev" id="lbPrev" type="button" aria-label="Foto anterior">‹</button>
+    <img id="lbImg" alt="" />
+    <button class="lb-nav next" id="lbNext" type="button" aria-label="Próxima foto">›</button>
+    <p class="lb-caption" id="lbCaption"></p>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
