@@ -13,7 +13,7 @@ const ITEMS = [
   { id: "cama-colchao", room: "Quarto", name: "Cama + colchão", price: 800,
     desc: "Cama de madeira maciça com cabeceira trabalhada, acompanha o colchão.",
     photos: ["cama-colchao.jpg"] },
-  { id: "cama-casal", room: "Quarto", name: "Cama de casal + colchão", price: 600,
+  { id: "cama-casal", room: "Quarto", name: "Cama de casal + colchão", price: 750,
     desc: "Cama box de casal, acompanha o colchão.", photos: ["cama-casal.jpg"] },
   { id: "criado-mudo", room: "Quarto", name: "Criado-mudo com gaveta", price: 80,
     desc: "Criado-mudo amadeirado com duas gavetas, puxadores metálicos e pés pretos.",
